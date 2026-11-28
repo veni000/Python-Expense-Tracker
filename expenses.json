@@ -1,0 +1,12 @@
+[
+    {
+        "name": "xyz",
+        "category": "food",
+        "amount": 1200.0
+    },
+    {
+        "name": "abc",
+        "category": "food",
+        "amount": 2200.0
+    }
+]
